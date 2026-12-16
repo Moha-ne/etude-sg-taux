@@ -30,6 +30,7 @@ python etude_sg_taux.py
 
 - `etude_sg_taux.py` : le script d'analyse
 - `resultats/jeu_de_donnees_mensuel.csv` : le jeu de données mensuel utilisé dans le rapport
+- `resultats/graphique_*.png` : les graphiques (niveaux, nuage de points et coefficients, corrélation glissante sur 24 mois)
 - `rapport/Rapport_SG_refinancement_et_taux.pdf` : le rapport rendu
 
 ## Sources des données
